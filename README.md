@@ -15,36 +15,47 @@ This sample demonstrates the Lazy Load Grouping feature in the Syncfusion [Blazo
 
 ## Prerequisites
 
-- Visual Studio 2022 or Visual Studio Code
-- .NET SDK compatible with the project's target framework
+- [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
+- [Visual Studio 2026](https://visualstudio.microsoft.com/downloads/) or [Visual Studio Code](https://code.visualstudio.com/)
 
-## How to Run the Project
+## Run with Visual Studio
 
-**Visual Studio 2022**
+**Visual Studio 2026**:
 
-1. Clone or download the repository.
-2. Open the solution file `LazyLoadGroup.sln`.
-3. Restore all NuGet packages.
-4. Set the `LazyLoadGroup` project as the startup project if required.
-5. Build the solution.
-6. Run the project using `Ctrl+F5`.
+- Clone or download this repository.
+- Open the project (`LazyLoadGroup.csproj`) file.
+- Restore the NuGet packages.
+- Run the project.
 
-**Visual Studio Code**
+**Visual Studio Code**:
 
-1. Open the repository folder in Visual Studio Code.
-2. Open the integrated terminal.
-3. Navigate to the project directory.
+- Clone or download this repository.
+- Open the repository folder in Visual Studio Code.
+- Open the integrated terminal.
+- Ensure that you are in the repository root directory where the `LazyLoadGroup.csproj` file is located.
+- Restore the project dependencies:
 
-```bash
+```shell
 dotnet restore
+```
+
+- Run the application:
+
+```shell
 dotnet run
 ```
 
-4. Open the local URL displayed in the terminal after the application starts. The repository README references `https://localhost:5001` as the sample URL.
+Open the URL displayed in the terminal after the application starts.
 
 ## Project Structure
 
-- `Pages/` — contains the Razor pages that host and render the Syncfusion DataGrid lazy load grouping sample.
+- `Components/Pages/Home.razor` - the Syncfusion DataGrid lazy load grouping sample.
+- `Components/Layout/` - the main layout and navigation menu.
+- `Program.cs` - registers Blazor Server and Syncfusion Blazor services.
+
+## Theme
+
+The sample uses the Syncfusion Fluent 2 theme (`fluent2.css`).
 
 ## Support and Feedback
 
