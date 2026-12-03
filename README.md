@@ -47,16 +47,6 @@ dotnet run
 
 Open the URL displayed in the terminal after the application starts.
 
-## Project Structure
-
-- `Components/Pages/Home.razor` - the Syncfusion DataGrid lazy load grouping sample.
-- `Components/Layout/` - the main layout and navigation menu.
-- `Program.cs` - registers Blazor Server and Syncfusion Blazor services.
-
-## Theme
-
-The sample uses the Syncfusion Fluent 2 theme (`fluent2.css`).
-
 ## Support and Feedback
 
 - For general product questions, visit the [Syncfusion Community Forum](https://www.syncfusion.com/forums) or [Syncfusion Support](https://www.syncfusion.com/support).
